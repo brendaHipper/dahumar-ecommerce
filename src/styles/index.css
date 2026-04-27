@@ -1,0 +1,36 @@
+/* universal styles */
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap');
+
+/* Universal Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Root Custom Properties */
+:root {
+    font-family: 'Outfit', system-ui, Avenir, Helvetica, Arial, sans-serif;
+    --palette-black: #000;
+    --palette-white: #fff;
+    --palette-orange: #F34A06;
+    --decoration-links: none;
+    --vignette-style: none;
+}
+
+.main-container{
+    width: 100%;
+    max-width: 1600px;
+    margin: 0 auto;
+    overflow: hidden;
+}
+
+a {
+    text-decoration: var(--decoration-links);
+    color: var(--palette-white);
+    cursor: pointer;
+}
+
+li {
+    list-style: none;
+}
